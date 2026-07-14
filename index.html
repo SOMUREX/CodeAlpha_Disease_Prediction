@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aegis | Sophisticated Clinical Disease Predictor & Analytics</title>
+    <meta name="description" content="An advanced client-side medical prediction engine leveraging classification algorithms (SVM, Logistic Regression, Random Forest, XGBoost) to assess clinical risk indicators.">
+    <!-- Google Fonts: Inter & Space Grotesk -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Grain Noise Overlay -->
+    <div class="grain-overlay"></div>
+
+    <!-- Floating Navigation Bar -->
+    <nav class="glass-nav" id="main-nav">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <i data-lucide="shield-check" class="emerald-text"></i>
+                <span>AEGIS.AI</span>
+            </div>
+            <div class="nav-links">
+                <a href="#hero" class="nav-link active">Dashboard</a>
+                <a href="#features" class="nav-link">Architecture</a>
+                <a href="#sandbox" class="nav-link">Predictor Console</a>
+                <a href="#bento" class="nav-link">Models</a>
+            </div>
+            <div class="nav-actions">
+                <button class="nav-btn-action" onclick="scrollToElement('#sandbox')">
+                    Launch Console
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="content-wrapper">
+        <!-- HERO SECTION -->
+        <section id="hero" class="hero-section">
+            <div class="hero-bg-text">DIAGNOSE</div>
+            <div class="hero-content">
+                <div class="hero-left">
+                    <div class="tag-container fade-in-up">
+                        <span class="pulse-dot"></span>
+                        <span class="tag-text">CLINICAL ENGINE V2.4 ONLINE</span>
+                    </div>
+                    <h1 class="hero-title fade-in-up">Predictive disease modeling. <br><span class="gradient-text">Absolute precision.</span></h1>
+                    <p class="hero-subtitle fade-in-up">
+                        A state-of-the-art diagnostic environment applying advanced classification architectures to structured medical datasets. Harnessing SVM, Random Forests, and Gradient Boosting for real-time risk classification.
+                    </p>
+                    <div class="hero-cta fade-in-up">
+                        <button class="pill-btn shadow-glow" onclick="scrollToElement('#sandbox')">
+                            <span>Execute Risk Simulator</span>
+                            <div class="pill-btn-icon">
+                                <i data-lucide="arrow-right"></i>
+                            </div>
+                        </button>
+                    </div>
+                </div>
+                <div class="hero-right">
+                    <!-- Glass Stat Stack -->
+                    <div class="glass-stats-stack">
+                        <div class="glass-stat-card fade-in-up" style="animation-delay: 0.1s">
+                            <span class="stat-label">SVM ACCURACY</span>
+                            <span class="stat-value">98.2%</span>
+                            <span class="stat-desc">UCI Breast Cancer Wisconsin</span>
+                        </div>
+                        <div class="glass-stat-card fade-in-up" style="animation-delay: 0.2s">
+                            <span class="stat-label">INFERENCE SPEED</span>
+                            <span class="stat-value">0.02s</span>
+                            <span class="stat-desc">Client-side model compile</span>
+                        </div>
+                        <div class="glass-stat-card fade-in-up" style="animation-delay: 0.3s">
+                            <span class="stat-label">DATASET VERDICT</span>
+                            <span class="stat-value">99.7%</span>
+                            <span class="stat-desc">Validation Area Under ROC</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURE GRID SECTION -->
+        <section id="features" class="feature-grid-section">
+            <div class="feature-grid-container">
+                <!-- Sticky Left Header -->
+                <div class="feature-left-sticky">
+                    <span class="section-label">ENGINE SPECIFICATIONS</span>
+                    <h2 class="section-heading">High-Fidelity Classification Architecture</h2>
+                    <p class="section-desc">
+                        Our engine processes highly dimensional clinical inputs, transforming complex biochemical indicators into direct, explainable probabilities.
+                    </p>
+                    <div class="spec-icons-grid">
+                        <div class="spec-icon-box">
+                            <div class="icon-circle">
+                                <i data-lucide="cpu"></i>
+                            </div>
+                            <div class="spec-details">
+                                <span class="spec-title">Multi-Classifier</span>
+                                <span class="spec-subtitle">Compare algorithms instantly</span>
+                            </div>
+                        </div>
+                        <div class="spec-icon-box">
+                            <div class="icon-circle">
+                                <i data-lucide="fingerprint"></i>
+                            </div>
+                            <div class="spec-details">
+                                <span class="spec-title">Privacy Preserving</span>
+                                <span class="spec-subtitle">Pure client-side calculations</span>
+                            </div>
+                        </div>
+                        <div class="spec-icon-box">
+                            <div class="icon-circle">
+                                <i data-lucide="activity"></i>
+                            </div>
+                            <div class="spec-details">
+                                <span class="spec-title">Live Telemetry</span>
+                                <span class="spec-subtitle">Iterative feature weighting</span>
+                            </div>
+                        </div>
+                        <div class="spec-icon-box">
+                            <div class="icon-circle">
+                                <i data-lucide="gauge"></i>
+                            </div>
+                            <div class="spec-details">
+                                <span class="spec-title">Explainable AI</span>
+                                <span class="spec-subtitle">Visualized feature influence</span>
+                            </div>
+                        </div>
+                        <div class="spec-icon-box">
+                            <div class="icon-circle">
+                                <i data-lucide="database"></i>
+                            </div>
+                            <div class="spec-details">
+                                <span class="spec-title">Gold Datasets</span>
+                                <span class="spec-subtitle">Calibrated to UCI ML repos</span>
+                            </div>
+                        </div>
+                        <div class="spec-icon-box">
+                            <div class="icon-circle">
+                                <i data-lucide="git-branch"></i>
+                            </div>
+                            <div class="spec-details">
+                                <span class="spec-title">Logistics & Trees</span>
+                                <span class="spec-subtitle">XGBoost & Random Forest</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Display Card -->
+                <div class="feature-right-card">
+                    <div class="display-card-inner">
+                        <!-- Abstract scanner overlay / background image placeholder -->
+                        <div class="scanner-visual">
+                            <svg viewBox="0 0 100 100" class="dna-helix">
+                                <path class="helix-strand" d="M10,50 Q25,20 40,50 T70,50 T100,50" fill="none" stroke="rgba(52, 211, 153, 0.3)" stroke-width="2"/>
+                                <path class="helix-strand-2" d="M10,50 Q25,80 40,50 T70,50 T100,50" fill="none" stroke="rgba(255, 255, 255, 0.15)" stroke-width="2"/>
+                                <!-- Helix rungs -->
+                                <line x1="20" y1="38" x2="20" y2="62" stroke="rgba(52, 211, 153, 0.4)" stroke-dasharray="2" />
+                                <line x1="30" y1="46" x2="30" y2="54" stroke="rgba(52, 211, 153, 0.4)" stroke-dasharray="2" />
+                                <line x1="50" y1="46" x2="50" y2="54" stroke="rgba(52, 211, 153, 0.4)" stroke-dasharray="2" />
+                                <line x1="60" y1="38" x2="60" y2="62" stroke="rgba(52, 211, 153, 0.4)" stroke-dasharray="2" />
+                                <line x1="80" y1="38" x2="80" y2="62" stroke="rgba(52, 211, 153, 0.4)" stroke-dasharray="2" />
+                            </svg>
+                            <div class="scanner-grid-pattern"></div>
+                        </div>
+                        
+                        <!-- Floating Glass System Analysis Card -->
+                        <div class="floating-analysis-card">
+                            <div class="analysis-header">
+                                <div class="pulse-indicator active"></div>
+                                <span class="analysis-title">SYSTEM ANALYSIS</span>
+                                <span class="analysis-verdict">STABLE</span>
+                            </div>
+                            <div class="analysis-body">
+                                <div class="analysis-stat-row">
+                                    <span>Feature Scaling (L2 Normalize)</span>
+                                    <span class="value-text">1.00</span>
+                                </div>
+                                <div class="progress-container">
+                                    <div class="progress-bar" style="width: 100%"></div>
+                                </div>
+                                <div class="analysis-stat-row">
+                                    <span>Classifier Inference State</span>
+                                    <span class="value-text active-status">READY</span>
+                                </div>
+                                <div class="progress-container">
+                                    <div class="progress-bar progress-animated" style="width: 100%"></div>
+                                </div>
+                                <div class="analysis-stat-row">
+                                    <span>Feature Importance Entropy</span>
+                                    <span class="value-text text-white">0.342</span>
+                                </div>
+                                <div class="progress-container">
+                                    <div class="progress-bar" style="width: 65%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DARK PRODUCTIVITY BLOCK: THE CLINICAL SANDBOX -->
+        <section id="sandbox" class="sandbox-section">
+            <div class="grid-lineart-overlay"></div>
+            <div class="sandbox-container">
+                <!-- Left instructions -->
+                <div class="sandbox-left">
+                    <span class="section-label text-emerald">PREDICTOR WORKSPACE</span>
+                    <h2 class="section-heading text-white">Live Diagnostic Simulator</h2>
+                    <p class="section-desc text-zinc">
+                        Configure clinical indicators below to test real-time disease classification. Select between Heart Disease, Diabetes, and Breast Cancer models.
+                    </p>
+
+                    <div class="step-guide-stack">
+                        <div class="step-guide-item active" id="step-1-indicator">
+                            <div class="step-num">01</div>
+                            <div class="step-content">
+                                <span class="step-title">Select Disease Model</span>
+                                <span class="step-desc">Pick active clinical profile (Bento grid or dropdown).</span>
+                            </div>
+                        </div>
+                        <div class="step-guide-item" id="step-2-indicator">
+                            <div class="step-num">02</div>
+                            <div class="step-content">
+                                <span class="step-title">Adjust Patient Biomarkers</span>
+                                <span class="step-desc">Modify blood measurements and history parameters.</span>
+                            </div>
+                        </div>
+                        <div class="step-guide-item" id="step-3-indicator">
+                            <div class="step-num">03</div>
+                            <div class="step-content">
+                                <span class="step-title">Select Engine Architecture</span>
+                                <span class="step-desc">Choose between SVM, Random Forest, XGBoost, or Logistic Regression.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right 3D Dashboard -->
+                <div class="sandbox-right">
+                    <div class="mockup-window-wrapper">
+                        <div class="mockup-window">
+                            <!-- Window Titlebar -->
+                            <div class="window-titlebar">
+                                <div class="window-dots">
+                                    <span class="dot red"></span>
+                                    <span class="dot yellow"></span>
+                                    <span class="dot green"></span>
+                                </div>
+                                <span class="window-title">aegis_diagnostic_console.sys</span>
+                                <div class="window-network" style="display: flex; gap: 8px;">
+                                    <span class="badge-network" id="connection-status-badge">SIMULATOR FALLBACK</span>
+                                    <span class="badge-network">SECURE ENGINE</span>
+                                </div>
+                            </div>
+                            
+                            <!-- Window Content -->
+                            <div class="window-content-inner">
+                                <!-- Console Upper Part: Selectors & Inputs -->
+                                <div class="console-setup">
+                                    <div class="setup-row">
+                                        <div class="input-group">
+                                            <label class="console-label">Target Diagnostic Model</label>
+                                            <div class="select-wrapper">
+                                                <select id="model-selector" class="console-select" onchange="switchModel(this.value)">
+                                                    <option value="heart">Heart Disease (UCI Cleaveland)</option>
+                                                    <option value="diabetes">Diabetes (UCI Pima Indians)</option>
+                                                    <option value="cancer">Breast Cancer (UCI Wisconsin)</option>
+                                                </select>
+                                                <i data-lucide="chevron-down" class="select-arrow"></i>
+                                            </div>
+                                        </div>
+                                        <div class="input-group">
+                                            <label class="console-label">Classification Algorithm</label>
+                                            <div class="algo-pill-buttons">
+                                                <button class="algo-pill active" onclick="switchAlgorithm('svm', this)">SVM</button>
+                                                <button class="algo-pill" onclick="switchAlgorithm('logistic', this)">LogReg</button>
+                                                <button class="algo-pill" onclick="switchAlgorithm('randomforest', this)">R-Forest</button>
+                                                <button class="algo-pill" onclick="switchAlgorithm('xgboost', this)">XGBoost</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="console-workspace-split">
+                                    <!-- Dynamic Inputs Box -->
+                                    <div class="console-inputs-panel">
+                                        <div class="inputs-header">
+                                            <i data-lucide="sliders-horizontal" class="emerald-text text-sm"></i>
+                                            <span>PATIENT BIOMARKERS</span>
+                                        </div>
+                                        <div class="inputs-scrollable-container" id="sliders-container">
+                                            <!-- Dynamically generated sliders based on selected dataset -->
+                                        </div>
+                                    </div>
+
+                                    <!-- Output Diagnostics Box -->
+                                    <div class="console-outputs-panel">
+                                        <div class="outputs-header">
+                                            <i data-lucide="binary" class="emerald-text text-sm"></i>
+                                            <span>CLASSIFIER ENGINE STATE</span>
+                                        </div>
+                                        
+                                        <!-- Live Chart / Results Visual -->
+                                        <div class="result-visual-box">
+                                            <div class="result-score-gauge">
+                                                <svg viewBox="0 0 100 100" class="gauge-svg">
+                                                    <circle cx="50" cy="50" r="40" class="gauge-bg" />
+                                                    <circle cx="50" cy="50" r="40" class="gauge-fill" id="gauge-fill-circle" />
+                                                </svg>
+                                                <div class="gauge-center-text">
+                                                    <span class="gauge-percentage" id="prediction-result-val">12%</span>
+                                                    <span class="gauge-desc">RISK RATING</span>
+                                                </div>
+                                            </div>
+                                            
+                                            <!-- Dynamic Health Level Label -->
+                                            <div class="risk-verdict-badge low-risk" id="risk-badge">
+                                                <span id="risk-badge-icon-wrapper" style="display: flex; align-items: center;">
+                                                    <i data-lucide="check-circle" class="badge-icon"></i>
+                                                </span>
+                                                <span id="risk-badge-text">Normal / Low Risk</span>
+                                            </div>
+                                        </div>
+
+                                        <!-- Parameter payload view -->
+                                        <div class="payload-box">
+                                            <div class="payload-titlebar">
+                                                <span>Telemetry Payload (JSON)</span>
+                                                <button class="copy-payload-btn" onclick="copyTelemetryPayload()">Copy</button>
+                                            </div>
+                                            <pre class="payload-content"><code id="json-payload-view">{}</code></pre>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Run Action Row -->
+                                <div class="console-footer-action">
+                                    <div class="telemetry-info">
+                                        <span class="telemetry-label">MODEL ENTROPY:</span>
+                                        <span class="telemetry-value text-white" id="entropy-val">0.142</span>
+                                        <span class="telemetry-divider">|</span>
+                                        <span class="telemetry-label">PRECISION:</span>
+                                        <span class="telemetry-value text-emerald" id="precision-val">97.1%</span>
+                                    </div>
+                                    
+                                    <button class="pill-btn action-run shadow-glow" onclick="runClassifierInference()">
+                                        <span>Trigger Inference Engine</span>
+                                        <div class="pill-btn-icon bg-emerald text-black">
+                                            <i data-lucide="play" class="play-icon"></i>
+                                        </div>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Bounce Status Tag at Bottom-Right -->
+                            <div class="bounce-status-tag">
+                                <span class="status-indicator-dot"></span>
+                                <span class="status-tag-text">ENGINE SYNCHRONIZED</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRICING BENTO GRID: DIAGNOSTIC MODELS BENTO GRID -->
+        <section id="bento" class="bento-section">
+            <div class="bento-header-wrapper">
+                <span class="section-label">DIAGNOSTIC BENCHMARKS</span>
+                <h2 class="section-heading text-black">Integrated Disease Classifiers</h2>
+                <p class="section-desc">
+                    Explore clinical dataset models from the gold standard UCI Machine Learning Repository. Activate any model to load its attributes into the workspace console.
+                </p>
+            </div>
+
+            <div class="bento-grid">
+                <!-- Card 1: Heart Disease -->
+                <div class="bento-card fade-in-up">
+                    <div class="bento-card-top bg-gradient-heart">
+                        <!-- ECG Wave SVG visual -->
+                        <div class="card-visual-wrapper">
+                            <svg viewBox="0 0 200 80" class="visual-svg heartbeat-svg">
+                                <path d="M 0,40 L 40,40 L 50,30 L 60,50 L 70,10 L 80,70 L 90,40 L 130,40 L 140,25 L 150,55 L 160,40 L 200,40" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="2.5" stroke-linecap="round" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="bento-card-bottom">
+                        <h3 class="bento-title">Heart Disease (UCI Cleaveland)</h3>
+                        <p class="bento-desc">Evaluates angiographic disease status based on 13 patient biomarkers, including age, resting blood pressure, cholesterol, and maximum heart rate.</p>
+                        
+                        <div class="bento-stats">
+                            <div class="bento-stat-item">
+                                <span class="metric-val">13</span>
+                                <span class="metric-lbl">Attributes</span>
+                            </div>
+                            <div class="bento-stat-item">
+                                <span class="metric-val">89.4%</span>
+                                <span class="metric-lbl">Avg Accuracy</span>
+                            </div>
+                            <div class="bento-stat-item">
+                                <span class="metric-val">303</span>
+                                <span class="metric-lbl">Records</span>
+                            </div>
+                        </div>
+
+                        <button class="bento-action-btn w-full" onclick="loadModelFromBento('heart')">
+                            Load Model Profile
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 2: Diabetes -->
+                <div class="bento-card fade-in-up" style="animation-delay: 0.1s">
+                    <div class="bento-card-top bg-gradient-diabetes">
+                        <!-- Glucose Rings SVG visual -->
+                        <div class="card-visual-wrapper">
+                            <svg viewBox="0 0 200 80" class="visual-svg glucose-svg">
+                                <circle cx="60" cy="40" r="18" fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="2" />
+                                <circle cx="140" cy="40" r="12" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="2" />
+                                <line x1="78" y1="40" x2="128" y2="40" stroke="rgba(255,255,255,0.5)" stroke-width="2" stroke-dasharray="4" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="bento-card-bottom">
+                        <h3 class="bento-title">Diabetes (UCI Pima Indians)</h3>
+                        <p class="bento-desc">Predicts onset of diabetes based on glucose tolerance, insulin levels, body mass index (BMI), blood pressure, and pedigree function.</p>
+                        
+                        <div class="bento-stats">
+                            <div class="bento-stat-item">
+                                <span class="metric-val">8</span>
+                                <span class="metric-lbl">Attributes</span>
+                            </div>
+                            <div class="bento-stat-item">
+                                <span class="metric-val">86.2%</span>
+                                <span class="metric-lbl">Avg Accuracy</span>
+                            </div>
+                            <div class="bento-stat-item">
+                                <span class="metric-val">768</span>
+                                <span class="metric-lbl">Records</span>
+                            </div>
+                        </div>
+
+                        <button class="bento-action-btn w-full" onclick="loadModelFromBento('diabetes')">
+                            Load Model Profile
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 3: Breast Cancer -->
+                <div class="bento-card fade-in-up" style="animation-delay: 0.2s">
+                    <div class="bento-card-top bg-gradient-cancer">
+                        <!-- Cellular Division / DNA strands SVG visual -->
+                        <div class="card-visual-wrapper">
+                            <svg viewBox="0 0 200 80" class="visual-svg cells-svg">
+                                <circle cx="50" cy="30" r="12" fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="2" />
+                                <circle cx="65" cy="50" r="10" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="1.5" />
+                                <circle cx="130" cy="40" r="15" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="2" />
+                                <circle cx="150" cy="35" r="6" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="1" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="bento-card-bottom">
+                        <h3 class="bento-title">Breast Cancer (UCI Wisconsin)</h3>
+                        <p class="bento-desc">Classifies tissue biopsy as benign or malignant based on digitized cell nuclei characteristics, including radius, texture, perimeter, and area.</p>
+                        
+                        <div class="bento-stats">
+                            <div class="bento-stat-item">
+                                <span class="metric-val">10</span>
+                                <span class="metric-lbl">Attributes</span>
+                            </div>
+                            <div class="bento-stat-item">
+                                <span class="metric-val">98.2%</span>
+                                <span class="metric-lbl">Avg Accuracy</span>
+                            </div>
+                            <div class="bento-stat-item">
+                                <span class="metric-val">569</span>
+                                <span class="metric-lbl">Records</span>
+                            </div>
+                        </div>
+
+                        <button class="bento-action-btn w-full" onclick="loadModelFromBento('cancer')">
+                            Load Model Profile
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer-section">
+        <div class="footer-container">
+            <div class="footer-left">
+                <div class="nav-brand">
+                    <i data-lucide="shield-check" class="emerald-text"></i>
+                    <span>AEGIS.AI</span>
+                </div>
+                <p class="footer-desc">
+                    Sophisticated client-side clinical analysis dashboards built for medical research and data telemetry simulation.
+                </p>
+            </div>
+            <div class="footer-right">
+                <span class="footer-copyright">&copy; 2026 AEGIS Predictive Systems. UCI Machine Learning Datasets. All calculations performed client-side.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- App JavaScript -->
+    <script src="app.js"></script>
+    <script>
+        // Simple helper for scrolling to target section
+        function scrollToElement(selector) {
+            const el = document.querySelector(selector);
+            if (el) {
+                el.scrollIntoView({ behavior: 'smooth' });
+                // If it's the sandbox, let's update active class in nav
+                document.querySelectorAll('.nav-link').forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href') === selector) {
+                        link.classList.add('active');
+                    }
+                });
+            }
+        }
+
+        // Active link scrolling logic
+        window.addEventListener('scroll', () => {
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('.nav-link');
+            let current = 'hero';
+
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 100;
+                if (window.scrollY >= sectionTop) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
